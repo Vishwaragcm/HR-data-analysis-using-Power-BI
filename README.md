@@ -1,2 +1,4 @@
 # HR-data-analysis-using-Power-BI
 This HR data analysis was carried out using Microsoft Power BI to gain actionable insights into workforce composition, employee performance, attrition trends, and overall organizational health. The objective was to enable data-driven HR decisions through interactive dashboards and visual analytics.
+Data from multiple HR sources was integrated, cleaned, and modeled in Power BI using Power Query and DAX. Key metrics such as total headcount, attrition rate, gender diversity, department-wise distribution, average salary were analyzed and visualized for deeper insights.
+The analysis enables HR leaders to identify retention risks, enhance diversity initiatives, and align workforce planning with organizational goals. Power BI dashboards now provide real-time visibility into HR metrics, improving transparency and strategic decision-making.
